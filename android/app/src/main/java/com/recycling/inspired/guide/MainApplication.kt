@@ -1,4 +1,4 @@
-package com.recyclinginspiredguide
+package com.recycling.inspired.guide
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.recyclinginspiredguide
+package com.recycling.inspired.guide
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
