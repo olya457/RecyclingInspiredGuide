@@ -26,7 +26,7 @@ export default function OnboardingScreen({ navigation }: Props) {
       {
         key: 's1',
         image: IMG_1,
-        title: 'Become Recycling Inspired',
+        title: 'Inspired: Recycling Guide',
         body: 'Learn how to correctly sort paper, plastic, glass, and organic waste. Build simple habits that help protect the environment every day.',
       },
       {
